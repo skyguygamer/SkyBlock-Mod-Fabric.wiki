@@ -2,3 +2,4 @@
 * Most of the information on what the Skyblock mod doing will be logged to the mc log under .minecraft
 * With the mod [modmenu](https://www.curseforge.com/minecraft/mc-mods/modmenu) for Fabric you can get information on the mod and other mods you may be using
 * There are quite a few aliases that can be used to save time when typing commands. You can find a list of them with `/saliases` in game
+* Herobrine was removed
