@@ -1,5 +1,7 @@
 * /shelp Lists the available commands in-game
 * /saliases Shows you a list of available command aliases
+* /staffnotify Notifys you with messages letting you know when staff join/leave
+* /toggle Allows you to toggle off certain messages that are sent by the server (leave the 2nd argument empty to enable/disable all toggles)
 * /autoadvert Allows you to automatically send a message every interval
 * /autobuy Auto buys 2 lottery tickets every 30 minutes
 * /autofix Automatically fixes your item when it's below 25%
@@ -13,3 +15,4 @@
 * /calc Lets you do simple math
 * /64 Divides an integer by 64
 * /hello Says hello!
+
