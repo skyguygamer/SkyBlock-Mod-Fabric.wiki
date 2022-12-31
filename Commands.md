@@ -1,4 +1,5 @@
 * /shelp Lists the available commands in-game
+* /thelp Don't
 * /saliases Shows you a list of available command aliases
 * /staffnotify Notifys you with messages letting you know when staff join/leave
 * /toggle Allows you to toggle off certain messages that are sent by the server (leave the 2nd argument empty to enable/disable all toggles)
